@@ -1,0 +1,8 @@
+- make sure autotools works
+- make sure building works
+- make sure unit tests pass
+- make sure integration tests pass
+- make sure the release is build-bootstrapped
+- make sure the package building works (.deb, .rpm)
+- make sure the version numbers all match
+- make sure all release milestone issues are resolved
